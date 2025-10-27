@@ -1,0 +1,104 @@
+
+
+*:root{
+    padding: 0;
+    margin: 0;
+}
+
+#main-container {
+    background-color: #8e8e8e9a;
+    display: grid;
+    grid-template-columns: 1fr 6fr 1fr;
+    grid-template-rows: 500px auto;
+    width: 100%;
+    height: 100%;
+}
+
+/*For hero section layout*/
+.hero-section {
+    grid-column: 2;
+    grid-row: 1 ;
+    background-color: #4CAF50;
+    color: white;
+}
+.hero-wrapper {
+    width: 100%;
+    height: 100%;
+   display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    font-size: 2rem;
+    padding:0 0 20px 0;
+    
+}
+.hero-section {
+    border-radius: 15px;
+}
+    /*For hero-section.main-header*/
+    .main-header {
+        width: 100%;
+        background-color: rgb(227, 228, 209);
+        backdrop-filter: blur(5px);
+        font-size: 1rem;
+        color: rgba(121, 98, 34, 0.712);
+        border-top-left-radius: 15px;
+        border-top-right-radius: 15px;
+        display: flex; /*Default: row direction*/
+        justify-content: space-around;
+        align-items: center; 
+    }
+    .main-header h3 {
+        font-size: large;
+    }
+    .nav-links {
+        display: flex;
+        justify-content: center;
+        align-self: center;
+        gap: 20px;
+        font-size: 16px;
+    }
+    .nav-content {
+        font-weight: bold;
+        font-size: 1rem;
+        text-align: center;
+        text-decoration: none;
+        color: rgba(98, 77, 19, 0.712);
+    }
+/*For hero content layout*/
+.hero-content {
+    width: 100%;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    height: 100%;
+    background-image: url('heroImg2.jpg');
+    background-size: cover; /*background repeat ko thể phủ hết*/
+}
+    /*For hero.main-content layout*/
+    .hero-content #main-content {
+        margin: 0 0 20px 60px;  
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: start;
+        gap: 10px;
+    }
+    .hero-content #main-content h3 {
+        margin: 10px 0 10px 0; /*Thứ tự: top right bottom left*/
+        color: white;
+    }
+    .hero-content #main-content #search-bar {
+        font-size: 1rem;
+        width: 300px;
+        height: 30px;
+        padding:10px;
+        border-radius: 20px;
+    }
+    .hero-content #main-content #search-button {
+        font-size: 1rem;
+        background-color: rgb(218, 142, 20);
+        border: 10px solid transparent;
+        border-radius: 5px;
+        color:aliceblue;
+    }
